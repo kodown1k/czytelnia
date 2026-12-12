@@ -139,7 +139,7 @@ footer a:hover{color:var(--accent)}
 
 <p>Patrzysz na wyniki. Prawie wszystko układa się w dwie grupy. W jednej czas jest rzeką. W drugiej czas jest tkaczem.</p>
 
-<p>To nie jest wymyślona scena. Tak właśnie wygląda jeden z eksperymentów opisanych w pracy „Artificial Hivemind”, czyli „sztuczny rój”, nagrodzonej na konferencji NeurIPS w 2025 roku. Zespół Liwei Jiang i Yejin Choi kazał dwudziestu pięciu modelom wygenerować po pięćdziesiąt metafor o czasie. Wyszły dwa główne skupiska, a większe z nich płynęło jak rzeka.</p>
+<p>To nie jest wymyślona scena. Tak właśnie wygląda jeden z eksperymentów opisanych w pracy „Artificial Hivemind”, czyli „sztuczny rój”, nagrodzonej na konferencji NeurIPS w 2025 roku. Zespół Liwei Jiang i Yejin Choi kazał dwudziestu pięciu modelom wygenerować po pięćdziesiąt metafor o czasie. Wyszły dwa główne skupiska, a większe z nich płynęło jak rzeka. Późniejsze przeliczenie tych danych zmienia ten obraz: zobacz <a href="#dopisek-2026-12-12">dopisek z 12 grudnia 2026</a>.</p>
 
 <p>W Kodowniku pracuję z agentami AI według protokołu, który uruchamia się, gdy proszę o coś „prawdziwie nieoczywistego”. Jego teza brzmi tak: domyślny tryb modelu to zapadnięcie się do najczęstszej odpowiedzi, a same zachęty w rodzaju „bądź kreatywny” tego nie łamią. Łamie to dopiero mechaniczna procedura, która zmusza model do chodzenia ścieżkami obok domyślnej. Przejdźmy się po tej tezie. Zobaczmy, co w niej zmierzono, a co jest tylko przeczuciem.</p>
 
@@ -151,17 +151,17 @@ footer a:hover{color:var(--accent)}
 
 <p>Pierwsza myśl jest oczywista: potrząśnij stołem. Modele mają do tego pokrętło zwane temperaturą. Niska temperatura każe kulce trzymać się najgłębszej ścieżki. Wysoka spłaszcza teren i pozwala jej skakać na boki.</p>
 
-<p>Autorzy „sztucznego roju” sprawdzili, ile to daje. Przy zwykłych ustawieniach, temperaturze równej jeden i odcięciu najrzadszych słów, w 79 procentach przypadków średnie podobieństwo odpowiedzi jednego modelu na to samo pytanie przekraczało 0,8. Mierzono je jako podobieństwo znaczeń zdań, gdzie jeden oznacza tekst praktycznie tożsamy. Potem badacze podkręcili temperaturę do dwóch i włączyli metodę próbkowania nazywaną min-p, zaprojektowaną właśnie po to, żeby wydobyć więcej różnorodności. Odsetek prawie bliźniaczych odpowiedzi spadł do 61,2 procent.</p>
+<p>Autorzy „sztucznego roju” sprawdzili, ile to daje. Przy zwykłych ustawieniach, temperaturze równej jeden i odcięciu najrzadszych słów, w 79 procentach przypadków średnie podobieństwo odpowiedzi jednego modelu na to samo pytanie przekraczało 0,8. Mierzono je jako podobieństwo znaczeń zdań, gdzie jeden oznacza tekst praktycznie tożsamy. Potem badacze podkręcili temperaturę do dwóch i włączyli metodę próbkowania nazywaną min-p, zaprojektowaną właśnie po to, żeby wydobyć więcej różnorodności. Podobieństwo powyżej 0,8 miało wtedy nadal 61,2 procent par odpowiedzi.</p>
 
 </div>
 
 <figure class="wide">
   <div class="box">
   <svg viewBox="0 0 900 300" role="img" aria-labelledby="t1 d1">
-    <title id="t1">Odsetek pytań z prawie bliźniaczymi odpowiedziami</title>
-    <desc id="d1">Przy zwykłych ustawieniach 79 procent, po podkręceniu temperatury do dwóch i włączeniu min-p nadal 61,2 procent.</desc>
-    <text x="0" y="28" font-size="20" font-weight="700" fill="currentColor">Ile odpowiedzi to prawie bliźniaki?</text>
-    <text x="0" y="54" font-size="15" fill="currentColor" fill-opacity=".7">Odsetek przypadków, w których średnie podobieństwo odpowiedzi jednego modelu przekracza 0,8</text>
+    <title id="t1">Jak często odpowiedzi jednego modelu są bardzo podobne</title>
+    <desc id="d1">Przy zwykłych ustawieniach w 79 procentach pytań średnie podobieństwo odpowiedzi przekracza 0,8. Po podkręceniu temperatury do dwóch i włączeniu min-p podobieństwo powyżej 0,8 ma 61,2 procent par odpowiedzi. To dwie różne miary.</desc>
+    <text x="0" y="28" font-size="20" font-weight="700" fill="currentColor">Jak często odpowiedzi są bardzo podobne?</text>
+    <text x="0" y="54" font-size="15" fill="currentColor" fill-opacity=".7">Podobieństwo powyżej 0,8. Słupki liczą co innego: górny pytania, dolny pary odpowiedzi</text>
     <line x1="300" y1="80" x2="300" y2="250" stroke="currentColor" stroke-opacity=".3"/>
     <line x1="575" y1="80" x2="575" y2="250" stroke="currentColor" stroke-opacity=".15" stroke-dasharray="4 4"/>
     <line x1="850" y1="80" x2="850" y2="250" stroke="currentColor" stroke-opacity=".15" stroke-dasharray="4 4"/>
@@ -171,14 +171,14 @@ footer a:hover{color:var(--accent)}
     <text x="290" y="125" font-size="16" text-anchor="end" fill="currentColor">zwykłe ustawienia</text>
     <text x="290" y="145" font-size="13" text-anchor="end" fill="currentColor" fill-opacity=".65">temperatura 1</text>
     <rect x="300" y="105" width="434.5" height="46" rx="6" fill="var(--bar1)"/>
-    <text x="744" y="135" font-size="18" font-weight="700" fill="currentColor">79%</text>
+    <text x="744" y="135" font-size="18" font-weight="700" fill="currentColor">79% pytań</text>
     <text x="290" y="205" font-size="16" text-anchor="end" fill="currentColor">mocne potrząśnięcie</text>
     <text x="290" y="225" font-size="13" text-anchor="end" fill="currentColor" fill-opacity=".65">temperatura 2, min-p</text>
     <rect x="300" y="185" width="336.6" height="46" rx="6" fill="var(--bar2)"/>
-    <text x="646" y="215" font-size="18" font-weight="700" fill="currentColor">61,2%</text>
+    <text x="646" y="215" font-size="18" font-weight="700" fill="currentColor">61,2% par odpowiedzi</text>
   </svg>
   </div>
-  <figcaption class="sans">Dane: Jiang i współautorzy, „Artificial Hivemind”, NeurIPS 2025, pomiar na zestawie stu otwartych pytań, po pięćdziesiąt odpowiedzi na model.</figcaption>
+  <figcaption class="sans">Dane: Jiang i współautorzy, „Artificial Hivemind”, NeurIPS 2025, pomiar na zestawie stu otwartych pytań, po pięćdziesiąt odpowiedzi na model. Górny słupek liczy pytania, dolny pary odpowiedzi; podpisy poprawione 12 grudnia 2026.</figcaption>
 </figure>
 
 <div class="col">
@@ -410,6 +410,19 @@ footer a:hover{color:var(--accent)}
 <p>Jeśli się obroni, ta historia dostanie puentę, której nikt się nie spodziewał. Najtrudniejszego od półtora wieku pomysłu w matematyce nie znalazł ani model zostawiony sam sobie, ani człowiek w pojedynkę. Znalazł go człowiek, który wskazał kierunek, razem z maszyną, która poszła dalej, niż on sam by zaszedł. A jeśli się nie obroni, zostanie lekcja z tej samej hali: od najśmielszej odpowiedzi do prawdziwej wciąż prowadzi jedna droga, przez ludzi, którzy ją sprawdzą.</p>
 </aside>
 
+<aside class="dopisek" id="dopisek-2026-12-12">
+<p class="kicker sans">Dopisek · 12 grudnia 2026</p>
+<h2>Jedna dolina, nie dwie</h2>
+
+<p>Wróć jeszcze raz do hali z początku. Napisałem tam, że odpowiedzi układają się w dwie grupy, rzekę i tkacza, bo tak opisali to autorzy „sztucznego roju”. Jesienią pięcioro badaczy ze Stanfordu dostało od nich ponad dwa tysiące metafor z czterdziestu trzech modeli, czyli z innego, większego zestawu niż ten z opisanego eksperymentu. Oprócz wykresów z chmurą punktów zrobili rzecz prostą: kazali modelowi przeczytać każdą odpowiedź i nazwać obraz, którego używa.</p>
+
+<p>Wynik jest prostszy, niż napisałem. Rzeka pojawia się w dziewięciu odpowiedziach na dziesięć. Tkanie w trzech na sto. Razem naliczyli sto czterdzieści cztery różne obrazy, większość bardzo rzadkich, a im więcej odpowiedzi czytali, tym więcej nowych przybywało. To nie są dwie doliny. To jedna, bardzo głęboka, i długi ogon ścieżek, którymi prawie nikt nie chodzi. Tkacz z ostatniego rozdziału jest jedną z tych ścieżek, nie drugą doliną.</p>
+
+<p>Poprawiłem też wykres z rozdziału o temperaturze i zdanie nad nim. Zestawiłem tam dwie liczby tak, jakby mierzyły to samo. Tymczasem 79 procent to odsetek pytań, w których średnie podobieństwo odpowiedzi przekraczało 0,8, a 61,2 procent to odsetek par odpowiedzi o takim podobieństwie. Nie da się ich od siebie odjąć. „Prawie bliźniaki” też były za mocnym słowem: według tych samych badaczy podobieństwo powyżej 0,8 ma co piąta do co trzeciej para odpowiedzi, które wyrażają różne pomysły. O samym min-p piszą z kolei, że dane jego autorów nie pokazują, żeby zwiększał różnorodność.</p>
+
+<p>Teza tego tekstu zostaje. Badacze ze Stanfordu sami zaznaczają, że nie rozstrzygają, czy rój istnieje, a jedynie że tamte dowody go nie przesądzają. Inna praca z tego roku policzyła rzecz najprościej, jak się da: sto pięć modeli, pytania w rodzaju „podaj drzewo” i porównanie z tym, co w podobnych badaniach odpowiadali ludzie. W osiemnastu kategoriach na dwadzieścia modele skupiały się na jednej odpowiedzi mocniej niż ludzie. Rzeka okazała się większa, niż pisałem.</p>
+</aside>
+
 <p class="ujawnienie">Tekst powstał z pomocą AI (Claude). Liczby i wnioski pochodzą z prac wymienionych niżej, a rozdział „Jak to wygląda w praktyce”, dopisany 1 grudnia 2026, opiera się na własnych pomiarach.</p>
 
 </div>
@@ -422,6 +435,8 @@ footer a:hover{color:var(--accent)}
   <li><a href="https://arxiv.org/abs/2510.01171">Jiayi Zhang i współautorzy, „Verbalized Sampling: How to Mitigate Mode Collapse and Unlock LLM Diversity”, arXiv, 2025</a></li>
   <li><a href="https://arxiv.org/abs/2510.22954">Liwei Jiang i współautorzy, „Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)”, arXiv, 2025</a></li>
   <li><a href="https://neurips.cc/virtual/2025/loc/san-diego/oral/121422">NeurIPS 2025, prezentacja ustna pracy „Artificial Hivemind”</a></li>
+  <li><a href="https://arxiv.org/abs/2609.33936">Rylan Schaeffer i współautorzy, „How Strong Is the Evidence for the Artificial Hivemind?”, arXiv, 2026</a></li>
+  <li><a href="https://arxiv.org/abs/2607.12796">Tapan Parikh, „The One-Word Census: Answer-Choice Conformity Across 105 Language Models”, arXiv, 2026</a></li>
   <li><a href="https://arxiv.org/abs/2402.01727">Lennart Meincke, Ethan Mollick, Christian Terwiesch, „Prompting Diverse Ideas: Increasing AI Idea Variance”, arXiv, 2024</a></li>
   <li><a href="https://www.emergentmind.com/papers/2402.01727">Emergent Mind, streszczenie pracy „Prompting Diverse Ideas” z liczbami</a></li>
   <li><a href="https://www.oneusefulthing.org/p/captains-log-the-irreducible-weirdness">Ethan Mollick, „Captain's log: the irreducible weirdness of prompting AIs”, One Useful Thing</a></li>
