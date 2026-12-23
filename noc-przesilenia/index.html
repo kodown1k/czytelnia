@@ -186,6 +186,9 @@ body.kino #seans:hover, body.kino #seans:focus-visible { opacity: 1; }
   background: var(--karta); color: var(--ksiezyc); font: 400 14px/1.45 var(--kroj-tekst); letter-spacing: 0; text-shadow: none; box-shadow: 0 14px 40px var(--cien); }
 .o-pokazie p { margin: 10px 0; }
 .lacze .o-pokazie a { padding: 0; border: 0; border-radius: 2px; background: none; color: var(--zar-mocny); text-decoration: underline; }
+/* Narzędzie kopii na GitHubie dopisuje na końcu strony akapit o zapisie adresu IP (jedyny akapit wprost w body). Bez tej reguły
+   ląduje on u góry, na pasku stanu; tu stoi w prawym dolnym rogu, widoczny i poza pokrętłami. */
+body > p { position: fixed; right: 14px; bottom: 6px; z-index: 5; margin: 0 !important; padding: 0 !important; max-width: min(30rem, 92vw) !important; text-align: right !important; text-shadow: 0 1px 4px #000; pointer-events: none; }
 @media (max-width: 1250px) { .lacze .wyjscie { display: none; } }
 @media (max-aspect-ratio: 1/1) {
   .lacze { left: 18px; flex-wrap: wrap; justify-content: flex-end; }
